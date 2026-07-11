@@ -151,7 +151,7 @@ function MainMenu({ onScreenChange }) {
         
           <div 
             id="game-credits" 
-            onClick={() => window.open('https://devaaron7.github.io/aaron-tracy-resume/', '_blank')}
+            onClick={() => window.open('https://aarontracy.dev/', '_blank')}
             className="menu-item"
           >
             Meet The Developer
